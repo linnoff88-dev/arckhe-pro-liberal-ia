@@ -1,10 +1,10 @@
-[![ARCKHÉ AI-liberal-ia — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/ARCKHÉ AI-liberal-ia/)
+[![ARCKHÉ AI-liberal-ia — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-pro-liberal-ia/)
 
 # ARCKHÉ AI-liberal-ia — ARCKHÉ AI
 
 Conteúdo do ecossistema **ARCKHÉ AI** publicado neste repositório.
 
-**URL:** https://linnoff88-dev.github.io/ARCKHÉ AI-liberal-ia/
+**URL:** https://linnoff88-dev.github.io/arckhe-pro-liberal-ia/
 
 ## Estrutura
 
@@ -18,7 +18,7 @@ Conteúdo do ecossistema **ARCKHÉ AI** publicado neste repositório.
 
 ## Navegação
 
-- [Página publicada](https://linnoff88-dev.github.io/ARCKHÉ AI-liberal-ia/)
+- [Página publicada](https://linnoff88-dev.github.io/arckhe-pro-liberal-ia/)
 - [Repositório](https://github.com/linnoff88-dev/ARCKHÉ AI-liberal-ia)
 
 ---
