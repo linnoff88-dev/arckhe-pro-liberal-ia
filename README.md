@@ -19,8 +19,8 @@ Conteúdo do ecossistema **ARCKHÉ AI** publicado neste repositório.
 ## Navegação
 
 - [Página publicada](https://linnoff88-dev.github.io/arckhe-pro-liberal-ia/)
-- [Repositório](https://github.com/linnoff88-dev/ARCKHÉ AI-liberal-ia)
+- [Repositório](https://github.com/linnoff88-dev/arckhe-pro-liberal-ia/ AI-liberal-ia)
 
 ---
 
-ARCKHÉ AI · [linnoff88-dev/ARCKHÉ AI-liberal-ia](https://github.com/linnoff88-dev/ARCKHÉ AI-liberal-ia)
+ARCKHÉ AI · [linnoff88-dev/ARCKHÉ AI-liberal-ia](https://github.com/linnoff88-dev/arckhe-pro-liberal-ia/ AI-liberal-ia)
